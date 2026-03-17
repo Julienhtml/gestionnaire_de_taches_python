@@ -1,4 +1,4 @@
-# ✅ Gestionnaire de tâches — Python
+# Gestionnaire de tâches — Python
 
 Un gestionnaire de tâches en terminal avec interface colorée, persistance des données et exécutable Windows.
 
